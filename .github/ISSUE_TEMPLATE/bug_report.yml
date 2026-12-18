@@ -1,0 +1,44 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part?
+      options:
+        - Reveal map
+        - Show all places
+        - Undo shown places
+        - A place is missing
+        - Mission problem after using the script
+        - Menu / language
+        - Game crash
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Which place or mission?
+      description: For a missing place, its name and area. For a mission problem, the mission name.
+  - type: input
+    id: version
+    attributes:
+      label: Map Reveal version and game build
+      placeholder: Map Reveal 1.0, game build 1.0.2.1
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: vise.log
+      description: Paste the map-reveal lines from vise.log or attach the file.
+      render: text
