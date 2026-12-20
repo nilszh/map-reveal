@@ -1,5 +1,7 @@
 # Map Reveal – clear the fog, see every place
 
+[![release](https://img.shields.io/github/v/release/nilszh/map-reveal?label=release&color=555)](https://github.com/nilszh/map-reveal/releases/latest) ![GTA VI](https://img.shields.io/badge/GTA%20VI-1.0.2.1-e5243b) [![built for VISE](https://img.shields.io/badge/built%20for-VISE-1f6feb)](https://github.com/letilav0/VISE) ![Luau](https://img.shields.io/badge/Luau-one%20script-555) ![controls](https://img.shields.io/badge/controls-VISE%20Menu-555) [![license](https://img.shields.io/github/license/nilszh/map-reveal?color=555)](https://github.com/nilszh/map-reveal/blob/main/LICENSE)
+
 A VISE Luau script for VODKA. Clear the fog from the whole map and show the places you normally only see
 after visiting them: gang hideouts, shops, bars and more. Everything is in the VISE menu, in English or
 German.
