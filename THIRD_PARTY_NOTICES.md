@@ -1,6 +1,6 @@
 # Third-party notices
 
-The place ids in `scripts/map-reveal.luau` come from the [GTA 6 hash database](https://github.com/NotHGM/gta6-hash-database), used under this licence:
+The place ids in `scripts/map-reveal.luau` come from the [hash database](https://github.com/NotHGM/gta6-hash-database), used under this licence:
 
 ```text
 

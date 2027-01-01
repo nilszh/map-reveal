@@ -8,7 +8,7 @@ German.
 
 <p align="center">
   <a href="https://github.com/nilszh/map-reveal/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/nilszh/map-reveal?style=flat-square&color=2b3240&label=release"></a>
-  <img alt="GTA VI 1.0.2.1" src="https://img.shields.io/badge/GTA%20VI-1.0.2.1-E81B2C?style=flat-square">
+  <img alt="Game build 1.0.2.1" src="https://img.shields.io/badge/game%20build-1.0.2.1-E81B2C?style=flat-square">
   <a href="https://github.com/letilav0/VISE"><img alt="Built for VISE" src="https://img.shields.io/badge/built%20for-VISE-2160F0?style=flat-square"></a>
   <img alt="One Luau script" src="https://img.shields.io/badge/Luau-one%20script-2b3240?style=flat-square">
   <img alt="Controls: VISE Menu" src="https://img.shields.io/badge/controls-VISE%20Menu-2b3240?style=flat-square">
@@ -124,6 +124,6 @@ MIT, see [LICENSE](LICENSE). The place ids come from a third-party database, als
 
 - Built on [VISE](https://github.com/letilav0/VISE) (scripting engine, SDK and native documentation)
   and [VODKA](https://github.com/skuza-oss/vodka).
-- Place ids: [GTA 6 hash database](https://github.com/NotHGM/gta6-hash-database) by NotHGM and contributors.
+- Place ids: [hash database](https://github.com/NotHGM/gta6-hash-database) by NotHGM and contributors.
 - Fog map id: found by Kyuhl for [Kerosene](https://github.com/ACDevkit/Kerosene).
-- How the game stores discovered places: [gtavimap-native](https://github.com/sizzlins/gtavimap-native).
+- How the game stores discovered places: [notes by sizzlins](https://github.com/sizzlins/gtavimap-native).

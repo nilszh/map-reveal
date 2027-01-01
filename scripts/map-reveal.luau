@@ -188,10 +188,10 @@ end
 -- Points of interest -----------------------------------------------------------------
 -- The map shows most places only once they are "discovered". The game keeps that per content
 -- location in its state flags (bit 0 = discovered; see
--- github.com/sizzlins/gtavimap-native src/save.rs).
+-- notes by sizzlins, see the README credits).
 --   MISC::_IS_DISCOVERED_CONTENT_LOCATION 0xABB2FEE2751F2952 (Hash) -> BOOL
 --   MISC::_SET_DISCOVERED_CONTENT_LOCATION 0x480014E54CD33903 (Hash, BOOL)
--- Ids: github.com/NotHGM/gta6-hash-database (gang operation owners, robbery locations and the
+-- Ids: hash database by NotHGM, see the README credits (gang operation owners, robbery locations and the
 -- "<type>_<area>_<nr>_sg<nr>" place names). The 13339 hashes of _TRY_GET_LOCATION_AT_INDEX are
 -- another id space: none of them has state flags (tested 18-12-2026).
 -- Left out: gang owner 0cd52291 (Kingfishers Stilt House), probably cut from the game.
